@@ -22,7 +22,7 @@ public class HomePageDefinitions {
 
     @Then("list of products should be displayed")
     public void list_of_products_should_be_displayed() {
-
+        action.verifyHomePage();
     }
 
     @Then("user selects the first product from the list")
