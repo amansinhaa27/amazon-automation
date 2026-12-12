@@ -11,6 +11,7 @@ public class HomePageDefinitions {
 
     @Given("user is on amazon homepage")
     public void user_is_on_amazon_homepage() {
+        action.verifyHomePage();
 
     }
 
