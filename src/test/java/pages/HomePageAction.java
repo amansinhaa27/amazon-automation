@@ -48,4 +48,13 @@ public class HomePageAction {
         helper.click(Locators.cartButton);
     }
 
+    public void verifyProductPage() {
+        String title = helper.getTitle();
+        if (title.contains("iphone")) {
+            test.pass("User is on Product page");
+        } else {
+            test.fail("User is not on Product page");
+        }
+    }
+
 }
