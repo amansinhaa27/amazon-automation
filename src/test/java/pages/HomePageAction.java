@@ -20,6 +20,15 @@ public class HomePageAction {
         this.test = test;
     }
 
+    public void verifyHomePage() {
+        String title = helper.getTitle();
+        if (title.contains("Amazon")) {
+            test.pass("User is on Amazon homepage");
+        } else {
+            test.fail("User is not on Amazon homepage");
+        }
+    }
+
     public void searchProduct(String productName) {
         helper.sendKeys(Locators.searchBox, productName);
         helper.enterAction(Locators.searchBox);

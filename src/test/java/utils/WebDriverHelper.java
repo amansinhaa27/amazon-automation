@@ -99,4 +99,8 @@ public class WebDriverHelper {
         ((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView(true);", element);
     }
 
+    public String getTitle() {
+        return driver.getTitle();
+    }
+
 }
